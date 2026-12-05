@@ -1,0 +1,1 @@
+{"name":"auralite-media","private":true,"type":"module","scripts":{"build":"python3 build.py"},"engines":{"node":">=22"},"dependencies":{"@netlify/blobs":"11.1.11"}}
